@@ -1,0 +1,664 @@
+{
+  "storyVersion": "v1.1 · 제작팀 창작 초안",
+  "generator": "built-in image_gen (세부 모델명은 도구에서 노출되지 않음)",
+  "promptVersion": "sc01-sc06-camera-v2",
+  "webFormat": "webp",
+  "assets": [
+    {
+      "assetId": "scene-sc01-base",
+      "sceneId": "SC01",
+      "cameraId": "base",
+      "path": "/assets/generated/scene-sc01-base.webp",
+      "referenceAssetId": null,
+      "invariants": [
+        "비가 그친 밤",
+        "복도",
+        "창문",
+        "매달린 물방울"
+      ],
+      "variants": [
+        "기준 장면 구도"
+      ],
+      "sourceIds": [
+        "S001"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "물방울과 복도 창문을 확인했으며, 배경 소품은 원문 밖 creative 후보입니다.",
+      "alt": "비가 그친 밤, 복도 창문에 길게 매달린 물방울과 젖은 바닥",
+      "caption": "원문을 바탕으로 만든 시각적 재구성",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 206650
+    },
+    {
+      "assetId": "scene-sc02-base",
+      "sceneId": "SC02",
+      "cameraId": "base",
+      "path": "/assets/generated/scene-sc02-base.webp",
+      "referenceAssetId": null,
+      "invariants": [
+        "밤",
+        "학교 과학실 창문 옆",
+        "서윤",
+        "젖은 상자",
+        "오래된 별자리 투영기"
+      ],
+      "variants": [
+        "기준 장면 구도"
+      ],
+      "sourceIds": [
+        "S002",
+        "S003"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "과학실 내부 창문 옆 위치를 확인했습니다. 실험기구·가방·인물 의상은 원문 밖 creative 후보입니다.",
+      "alt": "비가 그친 밤, 과학실 창문 옆에서 서윤이 젖은 상자와 오래된 별자리 투영기를 살펴보는 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 125300
+    },
+    {
+      "assetId": "scene-sc02-inner",
+      "sceneId": "SC02",
+      "cameraId": "inner",
+      "path": "/assets/generated/scene-sc02-inner.webp",
+      "referenceAssetId": "scene-sc02-base",
+      "invariants": [
+        "밤",
+        "학교 과학실 창문 옆",
+        "서윤",
+        "젖은 상자",
+        "오래된 별자리 투영기"
+      ],
+      "variants": [
+        "손과 상자 안 투영기를 가까이 강조",
+        "제한된 내부 시야"
+      ],
+      "sourceIds": [
+        "S002",
+        "S003"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "기준과 동일한 시간·장소·핵심 사물을 유지한 내부 시야입니다.",
+      "alt": "서윤의 손과 젖은 상자 안 오래된 별자리 투영기를 가까이 보여 주는 내부 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 내부 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 150236
+    },
+    {
+      "assetId": "scene-sc02-observer",
+      "sceneId": "SC02",
+      "cameraId": "observer",
+      "path": "/assets/generated/scene-sc02-observer.webp",
+      "referenceAssetId": "scene-sc02-base",
+      "invariants": [
+        "밤",
+        "학교 과학실 창문 옆",
+        "서윤",
+        "젖은 상자",
+        "오래된 별자리 투영기"
+      ],
+      "variants": [
+        "복도와 과학실의 공간 관계를 넓게 표시"
+      ],
+      "sourceIds": [
+        "S002",
+        "S003"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "새로운 사건이나 인물을 추가하지 않은 관찰자 시야로 검토 대기 중입니다.",
+      "alt": "복도와 과학실 창문 옆에서 서윤이 젖은 상자를 살펴보는 넓은 관찰자 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 관찰자 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 157724
+    },
+    {
+      "assetId": "scene-sc02-symbolic",
+      "sceneId": "SC02",
+      "cameraId": "symbolic",
+      "path": "/assets/generated/scene-sc02-symbolic.webp",
+      "referenceAssetId": "scene-sc02-base",
+      "invariants": [
+        "밤",
+        "학교 과학실 창문 옆",
+        "서윤",
+        "젖은 상자",
+        "오래된 별자리 투영기"
+      ],
+      "variants": [
+        "물방울·창문빛·바닥 반사를 강조"
+      ],
+      "sourceIds": [
+        "S002",
+        "S003"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "가능한 읽기용 강조이며 작가 의도나 유일한 해석으로 사용하지 않습니다.",
+      "alt": "물방울과 창문빛의 반사를 강조하면서 서윤과 젖은 상자 속 투영기를 보여 주는 상징 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 가능한 읽기 · 상징 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 200280
+    },
+    {
+      "assetId": "scene-sc03-base",
+      "sceneId": "SC03",
+      "cameraId": "base",
+      "path": "/assets/generated/scene-sc03-base.webp",
+      "referenceAssetId": null,
+      "invariants": [
+        "서윤",
+        "민재",
+        "서로 다른 판단"
+      ],
+      "variants": [
+        "기준 장면 구도"
+      ],
+      "sourceIds": [
+        "S004",
+        "S005"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "대화 내용과 다른 감정을 이미지가 확정하지 않는지 추가 교과 검토가 필요합니다.",
+      "alt": "과학실 창문을 두고 서로 다른 판단을 말하는 서윤과 민재",
+      "caption": "원문을 바탕으로 만든 시각적 재구성",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 114192
+    },
+    {
+      "assetId": "scene-sc04-base",
+      "sceneId": "SC04",
+      "cameraId": "base",
+      "path": "/assets/generated/scene-sc04-base.webp",
+      "referenceAssetId": null,
+      "invariants": [
+        "작은 스탠드",
+        "꺼지지 않은 불빛",
+        "젖은 바닥"
+      ],
+      "variants": [
+        "기준 장면 구도"
+      ],
+      "sourceIds": [
+        "S006",
+        "S007"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "빛의 길과 젖은 바닥을 확인했으며, 별자리 무늬는 원문 밖 creative 후보입니다.",
+      "alt": "어두운 과학실의 꺼지지 않은 작은 스탠드와 젖은 바닥 위 빛의 길",
+      "caption": "원문을 바탕으로 만든 시각적 재구성",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 172428
+    },
+    {
+      "assetId": "scene-sc01-inner",
+      "sceneId": "SC01",
+      "cameraId": "inner",
+      "path": "/assets/generated/scene-sc01-inner.webp",
+      "referenceAssetId": "scene-sc01-base",
+      "invariants": [
+        "비가 그친 밤",
+        "복도",
+        "창문",
+        "매달린 물방울"
+      ],
+      "variants": [
+        "제한된 내부 시야"
+      ],
+      "sourceIds": [
+        "S001"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "물방울과 복도 창문은 원문 단서이며 달빛·문·공간 분위기는 원문 밖 creative 후보입니다.",
+      "alt": "복도 창문 물방울과 젖은 반사를 가까이 보여 주는 내부 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 내부 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 251644
+    },
+    {
+      "assetId": "scene-sc01-observer",
+      "sceneId": "SC01",
+      "cameraId": "observer",
+      "path": "/assets/generated/scene-sc01-observer.webp",
+      "referenceAssetId": "scene-sc01-base",
+      "invariants": [
+        "비가 그친 밤",
+        "복도",
+        "창문",
+        "매달린 물방울"
+      ],
+      "variants": [
+        "인물과 공간의 관계를 넓게 표시"
+      ],
+      "sourceIds": [
+        "S001"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "물방울과 복도 창문은 원문 단서이며 달빛·문·공간 분위기는 원문 밖 creative 후보입니다.",
+      "alt": "복도·창문·젖은 바닥의 관계를 넓게 보여 주는 관찰자 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 관찰자 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 263250
+    },
+    {
+      "assetId": "scene-sc01-symbolic",
+      "sceneId": "SC01",
+      "cameraId": "symbolic",
+      "path": "/assets/generated/scene-sc01-symbolic.webp",
+      "referenceAssetId": "scene-sc01-base",
+      "invariants": [
+        "비가 그친 밤",
+        "복도",
+        "창문",
+        "매달린 물방울"
+      ],
+      "variants": [
+        "물·빛·빈 공간의 반복을 강조하는 가능한 읽기"
+      ],
+      "sourceIds": [
+        "S001"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "물방울과 복도 창문은 원문 단서이며 달빛·문·공간 분위기는 원문 밖 creative 후보입니다.",
+      "alt": "창문 물방울과 바닥 반사를 강조한 가능한 읽기용 상징 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 가능한 읽기 · 상징 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 266522
+    },
+    {
+      "assetId": "scene-sc03-inner",
+      "sceneId": "SC03",
+      "cameraId": "inner",
+      "path": "/assets/generated/scene-sc03-inner.webp",
+      "referenceAssetId": "scene-sc03-base",
+      "invariants": [
+        "서윤",
+        "민재",
+        "창문",
+        "서로 다른 판단"
+      ],
+      "variants": [
+        "제한된 내부 시야"
+      ],
+      "sourceIds": [
+        "S004",
+        "S005"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "대화의 내용과 창문은 원문 단서이며 표정·손동작·소품은 inference 또는 creative 후보입니다.",
+      "alt": "서윤의 시야에서 민재와 젖은 창문을 바라보는 내부 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 내부 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 100412
+    },
+    {
+      "assetId": "scene-sc03-observer",
+      "sceneId": "SC03",
+      "cameraId": "observer",
+      "path": "/assets/generated/scene-sc03-observer.webp",
+      "referenceAssetId": "scene-sc03-base",
+      "invariants": [
+        "서윤",
+        "민재",
+        "창문",
+        "서로 다른 판단"
+      ],
+      "variants": [
+        "인물과 공간의 관계를 넓게 표시"
+      ],
+      "sourceIds": [
+        "S004",
+        "S005"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "대화의 내용과 창문은 원문 단서이며 표정·손동작·소품은 inference 또는 creative 후보입니다.",
+      "alt": "과학실 창가의 두 사람과 공간 관계를 넓게 보여 주는 관찰자 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 관찰자 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 163068
+    },
+    {
+      "assetId": "scene-sc03-symbolic",
+      "sceneId": "SC03",
+      "cameraId": "symbolic",
+      "path": "/assets/generated/scene-sc03-symbolic.webp",
+      "referenceAssetId": "scene-sc03-base",
+      "invariants": [
+        "서윤",
+        "민재",
+        "창문",
+        "서로 다른 판단"
+      ],
+      "variants": [
+        "물·빛·빈 공간의 반복을 강조하는 가능한 읽기"
+      ],
+      "sourceIds": [
+        "S004",
+        "S005"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "대화의 내용과 창문은 원문 단서이며 표정·손동작·소품은 inference 또는 creative 후보입니다.",
+      "alt": "두 사람 사이 창문과 빗물 반사를 강조한 가능한 읽기용 상징 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 가능한 읽기 · 상징 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 189420
+    },
+    {
+      "assetId": "scene-sc04-inner",
+      "sceneId": "SC04",
+      "cameraId": "inner",
+      "path": "/assets/generated/scene-sc04-inner.webp",
+      "referenceAssetId": "scene-sc04-base",
+      "invariants": [
+        "작은 스탠드",
+        "꺼지지 않은 불빛",
+        "젖은 바닥",
+        "가느다란 빛의 길"
+      ],
+      "variants": [
+        "제한된 내부 시야"
+      ],
+      "sourceIds": [
+        "S006",
+        "S007"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "스탠드·불빛·젖은 바닥은 원문 단서이며 표정·별자리 무늬·색감은 가능한 읽기 또는 creative 후보입니다.",
+      "alt": "두 사람이 바라보는 작은 스탠드와 젖은 바닥의 빛을 가까이 보여 주는 내부 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 내부 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 144320
+    },
+    {
+      "assetId": "scene-sc04-observer",
+      "sceneId": "SC04",
+      "cameraId": "observer",
+      "path": "/assets/generated/scene-sc04-observer.webp",
+      "referenceAssetId": "scene-sc04-base",
+      "invariants": [
+        "작은 스탠드",
+        "꺼지지 않은 불빛",
+        "젖은 바닥",
+        "가느다란 빛의 길"
+      ],
+      "variants": [
+        "인물과 공간의 관계를 넓게 표시"
+      ],
+      "sourceIds": [
+        "S006",
+        "S007"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "스탠드·불빛·젖은 바닥은 원문 단서이며 표정·별자리 무늬·색감은 가능한 읽기 또는 creative 후보입니다.",
+      "alt": "두 사람·스탠드·젖은 바닥의 관계를 넓게 보여 주는 관찰자 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 관찰자 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 224846
+    },
+    {
+      "assetId": "scene-sc04-symbolic",
+      "sceneId": "SC04",
+      "cameraId": "symbolic",
+      "path": "/assets/generated/scene-sc04-symbolic.webp",
+      "referenceAssetId": "scene-sc04-base",
+      "invariants": [
+        "작은 스탠드",
+        "꺼지지 않은 불빛",
+        "젖은 바닥",
+        "가느다란 빛의 길"
+      ],
+      "variants": [
+        "물·빛·빈 공간의 반복을 강조하는 가능한 읽기"
+      ],
+      "sourceIds": [
+        "S006",
+        "S007"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "스탠드·불빛·젖은 바닥은 원문 단서이며 표정·별자리 무늬·색감은 가능한 읽기 또는 creative 후보입니다.",
+      "alt": "스탠드와 젖은 바닥 위 빛의 길을 강조한 가능한 읽기용 상징 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 가능한 읽기 · 상징 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 183208
+    },
+    {
+      "assetId": "scene-sc05-base",
+      "sceneId": "SC05",
+      "cameraId": "base",
+      "path": "/assets/generated/scene-sc05-base.webp",
+      "referenceAssetId": null,
+      "invariants": [
+        "서윤의 손",
+        "창문 손잡이",
+        "멈춤",
+        "기록되지 않은 일"
+      ],
+      "variants": [
+        "기준 장면 구도"
+      ],
+      "sourceIds": [
+        "S008",
+        "S009"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "손·손잡이·멈춤·기록되지 않은 일만 원문 단서로 두고 이후 사건은 이미지가 결정하지 않습니다.",
+      "alt": "비 내린 밤, 서윤의 손이 과학실 창문 손잡이 위에서 멈춘 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 115422
+    },
+    {
+      "assetId": "scene-sc05-inner",
+      "sceneId": "SC05",
+      "cameraId": "inner",
+      "path": "/assets/generated/scene-sc05-inner.webp",
+      "referenceAssetId": "scene-sc05-base",
+      "invariants": [
+        "서윤의 손",
+        "창문 손잡이",
+        "멈춤",
+        "기록되지 않은 일"
+      ],
+      "variants": [
+        "제한된 내부 시야"
+      ],
+      "sourceIds": [
+        "S008",
+        "S009"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "손·손잡이·멈춤·기록되지 않은 일만 원문 단서로 두고 이후 사건은 이미지가 결정하지 않습니다.",
+      "alt": "서윤의 손과 창문 손잡이를 가까이 보여 주는 내부 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 내부 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 134858
+    },
+    {
+      "assetId": "scene-sc05-observer",
+      "sceneId": "SC05",
+      "cameraId": "observer",
+      "path": "/assets/generated/scene-sc05-observer.webp",
+      "referenceAssetId": "scene-sc05-base",
+      "invariants": [
+        "서윤의 손",
+        "창문 손잡이",
+        "멈춤",
+        "기록되지 않은 일"
+      ],
+      "variants": [
+        "인물과 공간의 관계를 넓게 표시"
+      ],
+      "sourceIds": [
+        "S008",
+        "S009"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "손·손잡이·멈춤·기록되지 않은 일만 원문 단서로 두고 이후 사건은 이미지가 결정하지 않습니다.",
+      "alt": "서윤·창문 손잡이·젖은 과학실의 관계와 빈 공간을 보여 주는 관찰자 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 관찰자 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 139142
+    },
+    {
+      "assetId": "scene-sc05-symbolic",
+      "sceneId": "SC05",
+      "cameraId": "symbolic",
+      "path": "/assets/generated/scene-sc05-symbolic.webp",
+      "referenceAssetId": "scene-sc05-base",
+      "invariants": [
+        "서윤의 손",
+        "창문 손잡이",
+        "멈춤",
+        "기록되지 않은 일"
+      ],
+      "variants": [
+        "물·빛·빈 공간의 반복을 강조하는 가능한 읽기"
+      ],
+      "sourceIds": [
+        "S008",
+        "S009"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "손·손잡이·멈춤·기록되지 않은 일만 원문 단서로 두고 이후 사건은 이미지가 결정하지 않습니다.",
+      "alt": "멈춘 손·창문 손잡이·젖은 유리의 어두운 빈 공간을 강조한 가능한 읽기용 상징 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 가능한 읽기 · 상징 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 127396
+    },
+    {
+      "assetId": "scene-sc06-base",
+      "sceneId": "SC06",
+      "cameraId": "base",
+      "path": "/assets/generated/scene-sc06-base.webp",
+      "referenceAssetId": null,
+      "invariants": [
+        "다음 날 아침",
+        "열린 창문",
+        "창가의 상자",
+        "아침빛",
+        "빈 창틀",
+        "바닥의 물자국"
+      ],
+      "variants": [
+        "기준 장면 구도"
+      ],
+      "sourceIds": [
+        "S010",
+        "S011"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "아침의 결과는 보이되 누가 창문을 열었는지는 이미지가 확정하지 않습니다.",
+      "alt": "다음 날 아침, 열린 창문과 창가의 상자, 빈 창틀을 비추는 빛과 바닥의 물자국",
+      "caption": "원문을 바탕으로 만든 시각적 재구성",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 130170
+    },
+    {
+      "assetId": "scene-sc06-inner",
+      "sceneId": "SC06",
+      "cameraId": "inner",
+      "path": "/assets/generated/scene-sc06-inner.webp",
+      "referenceAssetId": "scene-sc06-base",
+      "invariants": [
+        "다음 날 아침",
+        "열린 창문",
+        "창가의 상자",
+        "아침빛",
+        "빈 창틀",
+        "바닥의 물자국"
+      ],
+      "variants": [
+        "제한된 내부 시야"
+      ],
+      "sourceIds": [
+        "S010",
+        "S011"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "아침의 결과는 보이되 누가 창문을 열었는지는 이미지가 확정하지 않습니다.",
+      "alt": "열린 창문 손잡이와 창가의 상자, 아침빛을 가까이 보여 주는 내부 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 내부 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 124178
+    },
+    {
+      "assetId": "scene-sc06-observer",
+      "sceneId": "SC06",
+      "cameraId": "observer",
+      "path": "/assets/generated/scene-sc06-observer.webp",
+      "referenceAssetId": "scene-sc06-base",
+      "invariants": [
+        "다음 날 아침",
+        "열린 창문",
+        "창가의 상자",
+        "아침빛",
+        "빈 창틀",
+        "바닥의 물자국"
+      ],
+      "variants": [
+        "인물과 공간의 관계를 넓게 표시"
+      ],
+      "sourceIds": [
+        "S010",
+        "S011"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "아침의 결과는 보이되 누가 창문을 열었는지는 이미지가 확정하지 않습니다.",
+      "alt": "열린 창문·창가의 상자·빈 창틀·물자국의 관계를 넓게 보여 주는 관찰자 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 관찰자 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 176264
+    },
+    {
+      "assetId": "scene-sc06-symbolic",
+      "sceneId": "SC06",
+      "cameraId": "symbolic",
+      "path": "/assets/generated/scene-sc06-symbolic.webp",
+      "referenceAssetId": "scene-sc06-base",
+      "invariants": [
+        "다음 날 아침",
+        "열린 창문",
+        "창가의 상자",
+        "아침빛",
+        "빈 창틀",
+        "바닥의 물자국"
+      ],
+      "variants": [
+        "물·빛·빈 공간의 반복을 강조하는 가능한 읽기"
+      ],
+      "sourceIds": [
+        "S010",
+        "S011"
+      ],
+      "reviewStatus": "visual-pass-pending-content-review",
+      "reviewNotes": "아침의 결과는 보이되 누가 창문을 열었는지는 이미지가 확정하지 않습니다.",
+      "alt": "빈 창틀과 아침빛, 바닥 물자국을 강조한 가능한 읽기용 상징 카메라 장면",
+      "caption": "원문을 바탕으로 만든 시각적 재구성 · 가능한 읽기 · 상징 카메라",
+      "dimensions": "1672x941",
+      "format": "webp",
+      "bytes": 128290
+    }
+  ],
+  "pending": []
+}
