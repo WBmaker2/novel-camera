@@ -21,13 +21,18 @@
 | 키보드 | 통과 | 장면 버튼 포커스 후 Tab으로 다음 장면 버튼 이동 확인 |
 | 모션 감소 | 통과 | `prefers-reduced-motion: reduce`에서 gi-pulse `animationName=none` 확인 |
 | 업데이트·교사 안내 | 통과 | 상단 팝오버와 교사 질문 팝오버 표시 확인 |
+| 공개 Pages | 통과 | [https://wbmaker2.github.io/novel-camera/](https://wbmaker2.github.io/novel-camera/)에서 제목, 첫 화면, `scene-sc01-inner.webp`, `naturalWidth=1672`, `naturalHeight=941` 확인 |
+| GitHub 저장소 | 통과 | [https://github.com/WBmaker2/novel-camera](https://github.com/WBmaker2/novel-camera)의 `main` 커밋과 Pages 워크플로 확인 |
+| HVC 관리자 등록 | 통과 | 관리자 카드에서 URL·GitHub URL·기존 태그 5개·직접 업로드 썸네일·과목·학년을 재확인 |
 
 ## 현재 제한
 
 - 생성 이미지 24개와 원문 요소를 대조해 `CURRICULUM-REVIEW.md`에 내부 검수 결과를 기록했다. 생성 이미지는 교과 근거가 아니라 창작 시각화이며, 독립 교과 검수자 2인의 확인과 교실 수용성 검토는 아직 남아 있다.
-- 공개 배포·GitHub Pages·HVC 등록·정적 갤러리 동기화는 이 문서 작성 시점에는 아직 확인하지 않았다.
-- 브라우저 테스트는 로컬 ego-browser 실행 증거이며 공개 배포 결과가 아니다.
+- 공개 Pages와 HVC 관리자 등록은 확인했다. HVC 공개 랜딩의 정적 갤러리 동기화는 별도 스킬 범위라 실행하지 않았다.
+- A~E의 상세 학생 흐름 측정은 로컬 ego-browser 실행 증거이며, 공개 Pages에서는 첫 화면·이미지 자산·가로 넘침을 별도로 확인했다.
 
 ## 재현 주소
 
 [로컬 읽기 작업대](http://127.0.0.1:5187/)
+
+[공개 GitHub Pages 작업대](https://wbmaker2.github.io/novel-camera/) · [GitHub 저장소](https://github.com/WBmaker2/novel-camera) · [HVC 관리자](https://hongs-vibe-coding-lab.vercel.app/admin)
